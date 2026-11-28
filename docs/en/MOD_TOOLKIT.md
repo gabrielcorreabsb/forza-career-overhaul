@@ -174,11 +174,12 @@ flag, open one Featured or multiplayer event to confirm nothing moved.
 - **Car level, car points (CP) and the price of CP (seven tests, November 2026):** the level curve in the cache is read by the client (a car crossed an
   edited threshold and showed the next level), but the CP the account receives, the CP paid per level and the price of a CP purchase did not change;
   an edited price made the purchase fail. The online service keeps the balance of every car; the cache only feeds the screens.
-- **A server of our own (a career with no online service) is not possible, and this project does not support it.** The game checks a signature
-  on every answer of the online service, and a replacement cannot produce it; there is no offline mode to fall back on. The same holds for faking
-  the answers of the real service. The only edit the client accepts is the one this project does: changes to the content it downloads and caches.
-  We do not document, test or help with redirecting the game's traffic. Anyone who tries it anyway does so **at their own risk**: it may break the
-  game, get an account flagged or banned, and may violate the game's terms of service.
+- **A server of our own (a career with no online service): no longer ruled out.** Earlier versions of this page said it was not
+  possible and not supported; that is no longer the project's position. A local server for the offline single-player career is part
+  of the project and **in development**. It is **not released**: this repository has no server code, program or setup instructions,
+  and there is nothing to install. The results on this page were measured with the official online service and still hold for it.
+  Multiplayer, and faking traffic to the official service, stay out. Modding may violate the game's terms of service and is **at your
+  own risk**.
 - **One field on a bench series, no effect on the credits paid:** the generator's payout modifier and overrides preset, and the
   series' AI difficulty. The player's own difficulty choice may mask the last one (hypothesis).
 - **Applying edits while the game is open ("live career") is refuted (verified, November 2026).** Swapping CmsCache blobs while the game runs fails on the very first file with `WinError 5` (access denied) because the running game holds file locks on the cache. The game must always be closed before any write. Dynamic variety comes from AI pools larger than 23 slots, multi-condition weather forecasts, progression gates, and applying before launch.

@@ -145,7 +145,9 @@ Edits to the gamedb also reach online play: restore the vanilla file before goin
 ## What is next
 
 State labels: **viable** (the mechanism is known), **to test** (plausible, needs a controlled run in game), **not possible**
-(decided by the game or its server, not by the content data).
+(decided by the game or its server, not by the content data). These results were measured with the official online service;
+a local FCO server for the offline single-player career is **in development and not released**
+([MOD_TOOLKIT](MOD_TOOLKIT.md)).
 
 | item | why | state |
 |---|---|---|

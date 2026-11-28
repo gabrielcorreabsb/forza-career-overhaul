@@ -51,7 +51,7 @@ piece is tested in game before it counts.
 | **Open car lists & filters** | open blocklist (>23 cars) and numeric ranges (year, PI, hp, 100 kg) | observed (D88, D96, D121) |
 | **Own poster and intro video** | custom poster art and full-screen Bink 2 intro video per series | verified / observed (D98–D119) |
 | **Base profile & Intro Series** | FCO cup alongside vanilla Builders Cup, built from our documented base profile | verified / observed ([PROGRESS](../en/PROGRESS.md)) |
-| **Prize cars, manufacturer affinity** | — | not possible: they live in the game's account and server |
+| **Prize cars, manufacturer affinity** | — | not possible from the cache: they live in the game's account and the official service (the FCO local server is in development, not released) |
 | **The end of the car-level grind (Car Points)** | — | tested 14/11/2026, blocked by the server: all upgrade categories are already unlocked at level 1, and the car level on screen follows the edited XP curve, but the Car Points never change (starting CP, CP per level and the CP price are the server's; a bought CP at an edited price is refused) |
 
 ## 3. Examples that already run

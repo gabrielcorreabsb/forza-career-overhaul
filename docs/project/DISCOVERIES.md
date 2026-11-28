@@ -1,4 +1,4 @@
-﻿# Discoveries — what we learned and what it unlocks
+# Discoveries — what we learned and what it unlocks
 
 > **Area: all three.** The running log of what we learned, with its evidence and
 > status, plus what each finding makes possible. Read next the guide for your

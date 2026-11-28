@@ -145,7 +145,9 @@ Edições no gamedb também chegam ao jogo online: restaure o arquivo vanilla an
 ## O que vem
 
 Rótulos: **viable** (o mecanismo é conhecido), **to test** (plausível, pede uma corrida controlada no jogo), **not possible**
-(decidido pelo jogo ou pelo servidor, não pelos dados de conteúdo).
+(decidido pelo jogo ou pelo servidor, não pelos dados de conteúdo). Esses resultados foram medidos com o serviço online oficial;
+um servidor local do FCO para a carreira single-player offline está **em desenvolvimento e não foi lançado**
+([MOD_TOOLKIT](MOD_TOOLKIT.md)).
 
 | item | por quê | estado |
 |---|---|---|

@@ -127,7 +127,7 @@
     <text class="b" x="50" y="21">Online Server</text>
     <text class="k" x="606" y="21" text-anchor="end">Authoritative live service</text>
     <rect x="618" y="8" width="82" height="18" rx="9" fill="#F85149"/><text class="p" x="659" y="21" text-anchor="middle">[SERVER]</text>
-    <text class="s" x="50" y="40">CLOSED: credits, prize cars, Car Points (CP), Challenge Hub payouts; no custom server (verified)</text>
+    <text class="s" x="50" y="40">Not editable from cache: credits, prize cars, Car Points (CP), Challenge Hub payouts (verified)</text>
   </g>
 
   <!-- Summary strip -->
@@ -137,5 +137,5 @@
     <text class="s" x="98" y="22">Override wins (laps, start) • Event TargetPI gates cars • AI Doc sets grid • Server owns economy</text>
   </g>
 
-  <text class="s" x="24" y="722">Evidence: docs/guides/HOW_FCO_IS_BUILT.md, docs/en/MOD_TOOLKIT.md. Status: 22 Nov 2026.</text>
+  <text class="s" x="24" y="722">Evidence: docs/guides/HOW_FCO_IS_BUILT.md, docs/en/MOD_TOOLKIT.md. Status: 28 Nov 2026.</text>
 </svg>

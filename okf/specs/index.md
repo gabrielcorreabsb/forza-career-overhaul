@@ -10,6 +10,7 @@ Declarative inputs for the generators.
 - [de_b](/specs/aifield_de_b.md) — AI grid definition for build_aifield.py.
 - [de_c](/specs/aifield_de_c.md) — AI grid definition for build_aifield.py.
 - [de_s](/specs/aifield_de_s.md) — AI grid definition for build_aifield.py.
+- [mc436](/specs/aifield_fco_all.md) — AI grid definition for build_aifield.py.
 - [ferrari_s](/specs/aifield_ferrari_s.md) — AI grid definition for build_aifield.py.
 - [flat700_a](/specs/aifield_flat700_a.md) — AI grid definition for build_aifield.py.
 - [flat800_s](/specs/aifield_flat800_s.md) — AI grid definition for build_aifield.py.
@@ -18,6 +19,7 @@ Declarative inputs for the generators.
 - [japan_c](/specs/aifield_japan_c.md) — AI grid definition for build_aifield.py.
 - [mirror_brz22](/specs/aifield_mirror_brz22.md) — AI grid definition for build_aifield.py.
 - [mirror_gt3rs23](/specs/aifield_mirror_gt3rs23.md) — AI grid definition for build_aifield.py.
+- [named23_a](/specs/aifield_named23_a.md) — AI grid definition for build_aifield.py.
 - [porsche_a](/specs/aifield_porsche_a.md) — AI grid definition for build_aifield.py.
 - [small12](/specs/aifield_small12.md) — AI grid definition for build_aifield.py.
 - [small16](/specs/aifield_small16.md) — AI grid definition for build_aifield.py.

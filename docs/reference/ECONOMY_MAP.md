@@ -92,7 +92,9 @@ top-3 finish, rounded to steps of 50. Which input sets the size of the base parc
 ## 5. Prizes belong to the server (tested, November 2026)
 
 Every attempt at a prize of our own showed the same split: **the client reads the edited data and marks the row
-completed, but credits and cars are granted by the server against its own challenge list.**
+completed, but credits and cars are granted by the server against its own challenge list.** "The server" here is the
+official online service; a local FCO server for the offline career is in development and not released, and none of these
+results has been retested on it.
 
 | test | result |
 |---|---|

@@ -63,6 +63,9 @@ the winner is fixed by the game's precedence rules:
 | **Player preset** | game difficulty settings | masks series damage (`DamageDifficulty`) and whether tyre wear applies | player's own settings override or mask series-level damage/wear defaults (**observed** D72/D79) |
 | **Server** | online service | credits granted, cars/prizes awarded, Car Points (CP), live Challenge Hub progress | **server-authoritative** ([ECONOMY_MAP](../reference/ECONOMY_MAP.md), **verified/observed** D56–D58/D75) |
 
+The **Server** row describes the official online service. A local FCO server for the offline single-player career is in
+development and not released ([MOD_TOOLKIT](../en/MOD_TOOLKIT.md)).
+
 ---
 
 ## 3. The base profile defaults

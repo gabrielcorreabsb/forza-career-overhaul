@@ -108,10 +108,10 @@ off-limits:
   D143–D145). Car prices are not in the gamedb, and the affinity discount and
   the driver-level milestone credit are checked or paid by the server (D129,
   D130, D142).
-- **No offline mode and no custom server (closed):** the client checks a
-  cryptographic signature on every response from the online service. This project
-  does not support, document, or assist with redirecting traffic or faking
-  server replies.
+- **The official online service cannot be edited from the cache (observed):**
+  what it counts and pays stays its own. A **local FCO server** for the offline
+  single-player career is part of the project, **in development and not
+  released** (see [Current status](#current-status--installer-plan)).
 - **Nothing changes while the game is running (verified):** writing to the
   cache while Forza Motorsport is open fails immediately with `WinError 5`
   (access denied) because the game locks its cache files. The game must always
@@ -132,13 +132,17 @@ off-limits:
   against your game's local cache with no game files distributed. It is also
   meant to fill the paying track ids with the season's own tracks before the
   game opens and to put the vanilla files back before you play online.
+- **In development (not released):** the **FCO server**, a local server for the
+  offline single-player career. This repository has no server code, program or
+  setup instructions yet, and there is nothing to install.
 
 ### Risk & Terms of Use
 
 > **Warning:** Modding violates the game's Terms of Use and may get you banned
 > from online features. Use at your own risk. Nothing here modifies multiplayer
-> or physics, and traffic redirection / server spoofing is explicitly out of
-> scope and unsupported.
+> or physics. The FCO server is meant only for the offline single-player career;
+> multiplayer, anti-cheat work and faking traffic to the official service are
+> out of scope and unsupported.
 
 ---
 
@@ -238,10 +242,10 @@ bundle of the rules, tools, specs and docs (generated; do not edit by hand).
 3. **Always `--dry-run` first, then apply with `--verify`.** Every apply creates
    an automatic backup; the tools refuse to run if you skip safety checks.
 4. **Never commit the CMS key, third-party tools, or plain-text copies of game files.**
-5. **No multiplayer, physics, account economy, or server spoofing.** This project
-   only edits career content read from `CmsCache` and local install visual/AI
-   files. It does not document, test, or support traffic redirection or custom
-   servers.
+5. **No multiplayer, physics or official-account changes.** The tools in this
+   repository only edit career content read from `CmsCache` and local install
+   visual/AI files. The FCO server (offline single-player, not released) is not
+   part of them. Faking traffic to the official service is not supported.
 
 ---
 
