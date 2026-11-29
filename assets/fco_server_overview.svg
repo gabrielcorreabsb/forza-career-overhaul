@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="100%" role="img" aria-labelledby="t d">
+  <title id="t">FCO server — where it fits and what it keeps</title>
+  <desc id="d">On the player's PC, the tools in this repository change the career content the game reads. The FCO server, which is in development, not released and not part of this repository, answers the offline single-player career. It mostly answers from data recorded in the maintainer's own sessions. It keeps the driver profile and in-game tunes, tested offline only, and has a local database with a fresh profile and a local admin page. Garage, shop, liveries and rewards are not kept yet, read-only race history is planned, and the credit ledger is blocked.</desc>
+  <style>
+    .bg{fill:#0B0E14;stroke:#30363D;stroke-width:1.5}
+    .card{fill:#11161F;stroke:#21262D;stroke-width:1}
+    .sum{fill:#161B22;stroke:#30363D;stroke-width:1}
+    .h{font:700 15px "Segoe UI",Helvetica,Arial,sans-serif;fill:#E6EDF3}
+    .s{font:11.5px "Segoe UI",Helvetica,Arial,sans-serif;fill:#9EA7B3}
+    .b{font:700 13px "Segoe UI",Helvetica,Arial,sans-serif;fill:#E6EDF3}
+    .p{font:700 10px "Segoe UI",Helvetica,Arial,sans-serif;fill:#0B0E14}
+    .ln{stroke:#484F58;stroke-width:1.5;fill:none}
+  </style>
+  <rect class="bg" x="1" y="1" width="758" height="498" rx="8"/>
+  <text class="h" x="24" y="30">FCO server — where it fits and what it keeps</text>
+  <text class="s" x="24" y="48">Offline single-player only. In development, not released.</text>
+
+  <!-- Legend -->
+  <g transform="translate(24,60)">
+    <rect x="0" y="0" width="146" height="20" rx="10" fill="#58A6FF"/><text class="p" x="73" y="14" text-anchor="middle">IN THIS REPOSITORY</text>
+    <rect x="156" y="0" width="146" height="20" rx="10" fill="#3FB950"/><text class="p" x="229" y="14" text-anchor="middle">SERVER (NOT HERE)</text>
+    <rect x="312" y="0" width="146" height="20" rx="10" fill="#D29922"/><text class="p" x="385" y="14" text-anchor="middle">NOT YET / BLOCKED</text>
+  </g>
+
+  <g transform="translate(24,96)">
+    <rect class="card" width="208" height="70" rx="6" style="stroke:#58A6FF"/>
+    <text class="b" x="12" y="22">FCO tools</text>
+    <text class="s" x="12" y="42">Build and apply career kits</text>
+    <text class="s" x="12" y="58">with the game closed</text>
+  </g>
+  <path class="ln" d="M232 131 h40 m-4 -4 l4 4 l-4 4"/>
+  <g transform="translate(276,96)">
+    <rect class="card" width="208" height="70" rx="6"/>
+    <text class="b" x="12" y="22">Forza Motorsport</text>
+    <text class="s" x="12" y="42">Reads the career content</text>
+    <text class="s" x="12" y="58">on your PC</text>
+  </g>
+  <path class="ln" d="M488 131 h36 m-32 -4 l-4 4 l4 4 m28 -8 l4 4 l-4 4"/>
+  <g transform="translate(528,96)">
+    <rect class="card" width="208" height="70" rx="6" style="stroke:#3FB950"/>
+    <text class="b" x="12" y="22">FCO server (local)</text>
+    <text class="s" x="12" y="42">Answers the career offline,</text>
+    <text class="s" x="12" y="58">mostly from recorded data</text>
+  </g>
+  <path class="ln" d="M632 166 v22 H128 v22 m-4 -4 l4 4 l4 -4 M380 188 v22 m-4 -4 l4 4 l4 -4 M632 188 v22 m-4 -4 l4 4 l4 -4"/>
+
+  <g transform="translate(24,214)">
+    <rect class="card" width="208" height="104" rx="6" style="stroke:#3FB950"/>
+    <text class="b" x="12" y="22">Driver profile</text>
+    <text class="s" x="12" y="44">The last saved profile</text>
+    <text class="s" x="12" y="60">comes back next session</text>
+    <text class="s" x="12" y="86">Tested offline only</text>
+  </g>
+  <g transform="translate(276,214)">
+    <rect class="card" width="208" height="104" rx="6" style="stroke:#3FB950"/>
+    <text class="b" x="12" y="22">In-game tunes</text>
+    <text class="s" x="12" y="44">Saved and listed again;</text>
+    <text class="s" x="12" y="60">car-to-tune link missing</text>
+    <text class="s" x="12" y="86">Tested offline only</text>
+  </g>
+  <g transform="translate(528,214)">
+    <rect class="card" width="208" height="104" rx="6" style="stroke:#3FB950"/>
+    <text class="b" x="12" y="22">Local database</text>
+    <text class="s" x="12" y="44">Fresh profile, reset and a</text>
+    <text class="s" x="12" y="60">local admin page</text>
+    <text class="s" x="12" y="86">Level change seen in game</text>
+  </g>
+
+  <g transform="translate(24,336)">
+    <rect class="card" width="712" height="100" rx="6" style="stroke:#D29922"/>
+    <text class="b" x="12" y="22">Not kept yet</text>
+    <text class="s" x="12" y="44">Next: garage. Later: shop purchases into the garage, liveries, rewards and gifts.</text>
+    <text class="s" x="12" y="64">Planned as read only: races, car affinity, pilot and rivals.</text>
+    <text class="s" x="12" y="84">Blocked: the credit ledger (the source of the race payout is unknown).</text>
+  </g>
+
+  <g transform="translate(24,450)">
+    <rect class="sum" width="712" height="28" rx="6"/>
+    <text class="s" x="12" y="19">No server code, program or setup instructions are published. Nothing to install yet.</text>
+  </g>
+  <text class="s" x="736" y="48" text-anchor="end">Status: 29 Nov 2026</text>
+</svg>

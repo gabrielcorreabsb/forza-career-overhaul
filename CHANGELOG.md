@@ -6,6 +6,8 @@ not published here: you generate your own kits from your copy of the game.
 
 ## Unreleased
 
+- **FCO server status in the README:** a new section with an overview diagram says what the unreleased local server does on the maintainer's machine, what it stores (profile and tunes, tested offline only) and what it does not keep yet. No server code, program or setup instructions are published. Documentation only.
+
 - **Position on a server of our own changed:** a local FCO server for the offline single-player career is now part of the project, in development and not released. No server code, program or setup instructions are published. This replaces the "not possible and not supported" statement of the earlier entry on car points (finding D75). README, MOD_TOOLKIT and PROGRESS (both languages), CAREER_MOD, HOW_FCO_IS_BUILT, ECONOMY_MAP and the layers diagram updated. Documentation only.
 
 - **The game database and own tracks that pay** (findings D128–D149 in [DISCOVERIES](docs/project/DISCOVERIES.md)): an edited row of the installed gamedb takes effect (a car's hood camera, a track's pit-lane limit and rolling-start speed); part prices in car points can be zeroed from the cache; the gamedb's AI tables, car prices, the affinity discount and the driver-level milestone credit do not act or are checked by the server. For tracks: a new track id earns nothing, the event's track field picks the track that loads and the pay, and the server pays only the ids of the game's credit/XP tables, so a track of our own earns behind one of those ids. PROGRESS (both languages) has Phases 0.12 and 0.13. Documentation only.

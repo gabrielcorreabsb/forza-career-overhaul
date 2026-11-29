@@ -133,8 +133,35 @@ off-limits:
   meant to fill the paying track ids with the season's own tracks before the
   game opens and to put the vanilla files back before you play online.
 - **In development (not released):** the **FCO server**, a local server for the
-  offline single-player career. This repository has no server code, program or
-  setup instructions yet, and there is nothing to install.
+  offline single-player career (see [FCO server](#fco-server-in-development)
+  below). This repository has no server code, program or setup instructions, and
+  there is nothing to install.
+
+### FCO server (in development)
+
+The FCO server is the part of the project meant to answer the career when it is
+played offline. It does not simulate a career yet: it mostly answers from data
+recorded in the maintainer's own sessions, plus the little it now stores.
+
+<p align="center">
+  <img src="assets/fco_server_overview.svg" alt="Where the FCO server fits: the tools in this repository change the career content the game reads, while the unreleased local server answers the offline career, keeps the driver profile, tunes and a local database, and does not yet keep the garage, rewards or credits" width="760">
+</p>
+
+Status on 29 November 2026, on the maintainer's machine only:
+
+| area | status |
+|---|---|
+| start the game, run one race and buy one car fully offline, by replaying one recorded session | verified |
+| start the game to the menu on the current server | verified |
+| local database, fresh profile, reset and local admin page | working; a level changed on the admin page showed in game |
+| keeping the driver profile and in-game tunes between sessions | built, tested offline only |
+| garage and shop purchases | not kept yet; the garage is the next stage |
+| liveries, rewards and gifts | not kept yet |
+| races, car affinity, pilot and rivals | recorded data today; serving them read only is planned |
+| credit ledger | blocked: the source of the race payout is unknown |
+
+Cache kits do not need this server. What the official service decides (such as
+credits and prize cars) is not yet controlled by it either.
 
 ### Risk & Terms of Use
 
